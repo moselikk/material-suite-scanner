@@ -1,0 +1,60 @@
+{
+    "name": "@material-suite/scanner",
+    "version": "0.0.1",
+    "description": "A versatile Vue 3 scanner plugin with multiple scanning strategies",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/moselikk/material-suite-scanner.git"
+    },
+    "bugs": {
+        "url": "https://github.com/moselikk/material-suite-scanner/issues"
+    },
+    "homepage": "https://github.com/moselikk/material-suite-scanner#readme",
+    "main": "index.ts",
+    "types": "index.ts",
+    "exports": {
+        ".": "./index.ts",
+        "./style": "./style/*.css"
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "vite build && vue-tsc --emitDeclarationOnly",
+        "dev": "vite build --watch",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "vue3",
+        "scanner",
+        "barcode",
+        "qrcode",
+        "plugin"
+    ],
+    "peerDependencies": {
+        "@capacitor/core": "^7.4.3",
+        "vue": "^3.3.0"
+    },
+    "dependencies": {
+        "@undecaf/zbar-wasm": "^0.11.0",
+        "mitt": "^3.0.1",
+        "onscan.js": "^1.5.2"
+    },
+    "devDependencies": {
+        "@types/node": "^24.3.0",
+        "@types/onscan.js": "^1.5.6",
+        "@vitejs/plugin-vue": "^6.0.0",
+        "typescript": "^5.9.2",
+        "vite": "^7.1.4",
+        "vue": "^3.5.20",
+        "vue-tsc": "^3.0.6"
+    },
+    "optionalDependencies": {
+        "@capacitor-mlkit/barcode-scanning": "^7.3.0",
+        "@capacitor/barcode-scanner": "^2.2.0",
+        "@capacitor/camera": "^7.0.2",
+        "@capawesome/capacitor-torch": "^7.0.2",
+        "capacitor-datawedge": "^0.3.5"
+    }
+}

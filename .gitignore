@@ -1,0 +1,55 @@
+# Node
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OS
+*.swp
+*.swo
+
+# Env & config
+!.env.example
+
+# Monorepo packages
+*/*/dist/
+*/*/build/
+*/*/coverage/
+*/*/node_modules/
+*/*/.turbo/
+*/*/ssl/
+
+
+android/.gradle/
+android/.idea/
+android/app/build/
+android/build/
+android/local.properties
+*.iml
+
+# Output
+coverage/
+*.tsbuildinfo
+
+# Lock file（建议保留锁文件，删除此行）
+# pnpm-lock.yaml
+
+# Capacitor/Cordova/Android/iOS
+*.apk
+*.ipa
+
+# Misc
+*.local
+
+# Turbo
+.turbo/
